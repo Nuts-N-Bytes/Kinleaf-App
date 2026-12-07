@@ -1,56 +1,27 @@
-# Kinleaf
+# Kinleaf: Sperm & Conditions Apply
 
+**One night of enthusiasm. Nine months of admin.**
 
-**A local-first organizer for cycles, pregnancy, and early parenthood.**
+[Open Kinleaf](https://kinleaf.xyz/) · [Browse the public source snapshot](local-web/)
 
+## So you planted a seed
 
-[Open the live Local Edition](https://kinleaf-local.vercel.app/) · [Browse the recovered web files](local-web/)
+Kinleaf is for the partner who wants to be useful without being handed a third reminder. Keep dates, notes, files, and the stuff you said you’d handle in one place. “We should buy a car seat” and “I bought a car seat” are different sentences.
 
+| Desk | What it actually does |
+| --- | --- |
+| **Branch Manager** | Start here and find what needs attention. |
+| **The Pullout Calendar** | Track appointments, due dates, milestones, and tasks. |
+| **Piss & Tell** | Keep private notes. Decide for yourself who gets a copy. |
+| **From Seed to Shit** | Collect photos, documents, and stories from the ride. |
 
-## What is included
+## The fine print bites back
 
+- **Can my partner see my records?** There are no shared accounts or live invitations in the public app. Records stay in this browser unless you export them and share the file. The signed-in workspace is a separate test build, not a public release.
+- **Can it tell me if I’m pregnant?** No. Cycle and milestone estimates are not diagnoses or contraception. If something is urgent, don’t troubleshoot it with a damn calendar. Seek qualified care.
+- **Mind your own damn data.** Export a backup before clearing site data or switching devices. Exported files can contain readable private records. Keep them somewhere safe.
+- **Something broke?** Report a reproducible bug in [Issues](https://github.com/Nuts-N-Bytes/Kinleaf-App/issues). Leave out health details and identifying screenshots.
 
-The **Local Edition** supports cycle and milestone tracking, journal entries, tasks, appointments, photos and documents, and local export/import. This repository preserves the existing public static deployment snapshot while a signed-in, invitation-based edition is being prepared. It is not the original full TypeScript repository or a source release of the collaborative Invite Edition.
+## Source and testing
 
-
-## Run locally
-
-
-1. Clone this repository or download and extract GitHub’s source ZIP.
-2. In the repository root, run:
-
-
-~~~sh
-python3 -m http.server 8080 --bind 127.0.0.1 --directory local-web
-~~~
-
-
-On Windows, use `py -m http.server 8080 --bind 127.0.0.1 --directory local-web`. Open http://127.0.0.1:8080/. Stop the server with Ctrl+C. Do not open the raw HTML with a file URL for this exact snapshot; its ES modules and offline cache expect localhost or HTTPS.
-
-
-## File tree
-
-
-~~~text
-README.md                This guide
-LICENSE                  Existing repository license notice
-local-web/
-  README.md              Snapshot summary
-  index.html             App entry point
-  app.js                 Browser application
-  model.js               Local data and domain logic
-  style.css              Interface styles
-  illustration.svg       Bundled artwork
-  sw.js                  Offline service worker
-  vercel.json            Recovered static deployment configuration
-~~~
-
-
-## Privacy, limits, and support
-
-
-- Local entries live in the browser profile at the app’s address. Clearing site data can remove them. Export a backup, keep it private, and test import on synthetic data.
-- The hosted website was not moved. Invite services, server code, production configuration secrets, and real user records are not in this public repository.
-- Kinleaf is an organizer, not a diagnostic tool or a substitute for professional care. Use fictional data when demonstrating or reporting an issue.
-- Report reproducible problems in [Issues](https://github.com/Nuts-N-Bytes/Kinleaf-App/issues) without health or identifying information.
-
+The repository keeps a public browser source snapshot in `local-web/` (entry page, app logic, styles, artwork and service worker). Use [kinleaf.xyz](https://kinleaf.xyz/) for the current published experience. The repository contains no private records, credentials, or hosted workspace backend.
